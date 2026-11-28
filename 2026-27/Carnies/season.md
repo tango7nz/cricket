@@ -17,7 +17,7 @@ Next game: 5 Dec 2026, Carnies v Preb Fine Legs at Southbridge Domain, 2:00pm.
 | Matt Stone |  | 0 | 23 | 9 | 0 |  | 4 | 0 | 32 | 23 | 8.00 | 139.1 | 0 | 3 | 1 |
 | Alastair Malcolm | 3* | 20 |  | 1* |  |  | 3 | 2 | 24 | 20 | 24.00 | 92.3 | 0 | 1 | 1 |
 | Hamish Johnson | dnb | 4* | 1* | 4 | dnb | 9 | 4 | 2 | 18 | 9 | 9.00 | 45.0 | 0 | 0 | 0 |
-| Billy Jones | dnb | 5 |  |  |  |  | 1 | 0 | 5 | 5 | 5.00 | 25.0 | 0 | 0 | 0 |
+| Billy Jones | dnb | 5 |  |  |  | dnb | 1 | 0 | 5 | 5 | 5.00 | 25.0 | 0 | 0 | 0 |
 | James Mckegg |  |  | 0 |  |  |  | 1 | 0 | 0 | 0 | 0.00 | 0.0 | 0 | 0 | 0 |
 
 † retired after passing 50, and counted as not out. * not out at the end of the innings. dnb means he was in the side and did not bat. A blank cell means he was not in the side.
@@ -34,7 +34,7 @@ Next game: 5 Dec 2026, Carnies v Preb Fine Legs at Southbridge Domain, 2:00pm.
 | George Murphy | - | 0/1 | 0/18 | 0/9 | 1/16 | 1/1 | 6.1 | 0 | 45 | 2 | 22.50 | 7.30 | 1/1 |
 | Richard Booth | 0/13 | 0/25 | 0/23 | 0/10 |  | 1/8 | 11.4 | 0 | 79 | 1 | 79.00 | 6.77 | 1/8 |
 | Cameron Renouf | - | - | - |  | 0/7 | - | 1.0 | 0 | 7 | 0 | - | 7.00 | 0/7 |
-| Billy Jones | 0/25 | 0/17 |  |  |  |  | 5.0 | 0 | 42 | 0 | - | 8.40 | 0/17 |
+| Billy Jones | 0/25 | 0/17 |  |  |  | - | 5.0 | 0 | 42 | 0 | - | 8.40 | 0/17 |
 | James Mckegg |  |  | 0/22 |  |  |  | 2.0 | 0 | 22 | 0 | - | 11.00 | 0/22 |
 | Gautham |  |  |  | - | 0/17 | 0/19 | 3.0 | 0 | 36 | 0 | - | 12.00 | 0/17 |
 
@@ -86,7 +86,7 @@ Scorecard: [2026-11-07 vs Sticky Wickets.pdf](<Scorecards/2026-11-07 vs Sticky W
 
 Scorecard: [2026-11-21 vs 69ers.pdf](<Scorecards/2026-11-21 vs 69ers.pdf>)
 
-**28 Nov against Greendale.** The card leaves the ground blank. PlayHQ has this one at Greendale Domain. Carnies bowled first and kept Greendale to 73 for 6 in 16.1 overs. Hugh Burns took 3 for 8, and bowled the second Jackson for a duck with the last ball. Tim made 33 off 32 and Quin was 21 not out off 37. Ed took 3 for 14 in the chase. Richard Booth made 9 off 4, Gautham was caught for a duck off 2, and George Murphy went at 36 for 5. Hugh Burns finished 29 not out off 19, Steve Meikle was 8 not out, and the winning runs came in the 13th over. Five wickets down meant no chase bonus. The eighth did not bat or bowl, and the card leaves him unnamed.
+**28 Nov against Greendale.** The card leaves the ground blank. PlayHQ has this one at Greendale Domain, and at 2:00pm. Carnies started at 12:30. Billy Jones was back in the side for the first time since 16 Oct, which he marked by staying home. He had 2pm in his head, and he was waiting to leave when Steve Meikle told him not to bother: Carnies were 10 overs into the field, and Greendale had only brought seven as well. The chat had said 12:30 twice. Billy called himself a plonker. He did not bat or bowl. Hugh Burns took 3 for 8, and bowled the second Jackson for a duck with the last ball. Tim made 33 off 32 and Quin was 21 not out off 37. Ed took 3 for 14 in the chase. Richard Booth made 9 off 4, Gautham was caught for a duck off 2, and George Murphy went at 36 for 5. Hugh Burns finished 29 not out off 19, Steve Meikle was 8 not out, and the winning runs came in the 13th over. Five wickets down meant no chase bonus.
 
 Scorecard: [2026-11-28 vs Greendale.pdf](<Scorecards/2026-11-28 vs Greendale.pdf>)
 
