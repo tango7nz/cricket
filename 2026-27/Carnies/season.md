@@ -1,42 +1,42 @@
 # LSCC Carnies, 2026-27
 
-5 games played, 3 wins and 2 losses, 20 points. On the PlayHQ ladder at 21 Nov 2026, Carnies are first.
+6 games played, 4 wins and 2 losses, 26 points. On the PlayHQ ladder at 29 Nov 2026, Carnies are third.
 
-Next game: 28 Nov 2026, T20 Greendale/Sth Malvern Social v Carnies at Greendale Domain, 2:00pm.
+Next game: 5 Dec 2026, Carnies v Preb Fine Legs at Southbridge Domain, 2:00pm.
 
 ## Most runs
 
-| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | I | NO | Runs | HS | Ave | SR | 50 | 4s | 6s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| George Murphy | 27* | 1 | 50† | 19 | 53† | 5 | 3 | 150 | 53† | 75.00 | 107.1 | 2 | 12 | 5 |
-| Cameron Renouf | 50† | 31 | 23 |  | 6 | 4 | 1 | 110 | 50† | 36.67 | 122.2 | 1 | 14 | 2 |
-| Hugh Burns | dnb | 29 | 2 | 24 | 40 | 4 | 0 | 95 | 40 | 23.75 | 135.7 | 0 | 9 | 4 |
-| Steve Meikle | dnb |  | 10 | 46 | 11* | 3 | 1 | 67 | 46 | 33.50 | 124.1 | 0 | 10 | 0 |
-| Richard Booth | 0 | 5 | 50† | 12 |  | 4 | 1 | 67 | 50† | 22.33 | 152.3 | 1 | 10 | 2 |
-| Gautham |  |  |  | 31* | 3* | 2 | 2 | 34 | 31* | - | 94.4 | 0 | 4 | 0 |
-| Matt Stone |  | 0 | 23 | 9 | 0 | 4 | 0 | 32 | 23 | 8.00 | 139.1 | 0 | 3 | 1 |
-| Alastair Malcolm | 3* | 20 |  | 1* |  | 3 | 2 | 24 | 20 | 24.00 | 92.3 | 0 | 1 | 1 |
-| Hamish Johnson | dnb | 4* | 1* | 4 | dnb | 3 | 2 | 9 | 4* | 9.00 | 32.1 | 0 | 0 | 0 |
-| Billy Jones | dnb | 5 |  |  |  | 1 | 0 | 5 | 5 | 5.00 | 25.0 | 0 | 0 | 0 |
-| James Mckegg |  |  | 0 |  |  | 1 | 0 | 0 | 0 | 0.00 | 0.0 | 0 | 0 | 0 |
+| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | 28 Nov | I | NO | Runs | HS | Ave | SR | 50 | 4s | 6s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| George Murphy | 27* | 1 | 50† | 19 | 53† | 6 | 6 | 3 | 156 | 53† | 52.00 | 102.0 | 2 | 13 | 5 |
+| Hugh Burns | dnb | 29 | 2 | 24 | 40 | 29* | 5 | 1 | 124 | 40 | 31.00 | 139.3 | 0 | 13 | 5 |
+| Cameron Renouf | 50† | 31 | 23 |  | 6 | 8 | 5 | 1 | 118 | 50† | 29.50 | 118.0 | 1 | 15 | 2 |
+| Richard Booth | 0 | 5 | 50† | 12 |  | 9 | 5 | 1 | 76 | 50† | 19.00 | 158.3 | 1 | 12 | 2 |
+| Steve Meikle | dnb |  | 10 | 46 | 11* | 8* | 4 | 2 | 75 | 46 | 37.50 | 108.7 | 0 | 10 | 0 |
+| Gautham |  |  |  | 31* | 3* | 0 | 3 | 2 | 34 | 31* | 34.00 | 89.5 | 0 | 4 | 0 |
+| Matt Stone |  | 0 | 23 | 9 | 0 |  | 4 | 0 | 32 | 23 | 8.00 | 139.1 | 0 | 3 | 1 |
+| Alastair Malcolm | 3* | 20 |  | 1* |  |  | 3 | 2 | 24 | 20 | 24.00 | 92.3 | 0 | 1 | 1 |
+| Hamish Johnson | dnb | 4* | 1* | 4 | dnb | 9 | 4 | 2 | 18 | 9 | 9.00 | 45.0 | 0 | 0 | 0 |
+| Billy Jones | dnb | 5 |  |  |  |  | 1 | 0 | 5 | 5 | 5.00 | 25.0 | 0 | 0 | 0 |
+| James Mckegg |  |  | 0 |  |  |  | 1 | 0 | 0 | 0 | 0.00 | 0.0 | 0 | 0 | 0 |
 
 † retired after passing 50, and counted as not out. * not out at the end of the innings. dnb means he was in the side and did not bat. A blank cell means he was not in the side.
 
 ## Most wickets
 
-| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | O | M | R | W | Ave | Econ | Best |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hugh Burns | 2/11 | 0/21 | 3/18 | 1/29 | 1/15 | 18.0 | 0 | 94 | 7 | 13.43 | 5.22 | 3/18 |
-| Alastair Malcolm | 1/7 | 1/13 |  | 3/30 |  | 8.0 | 0 | 50 | 5 | 10.00 | 6.25 | 3/30 |
-| Matt Stone |  | 0/7 | 3/21 | 1/24 | 1/20 | 10.0 | 0 | 72 | 5 | 14.40 | 7.20 | 3/21 |
-| Steve Meikle | 0/17 |  | 0/21 | 0/27 | 4/12 | 12.4 | 0 | 77 | 4 | 19.25 | 6.08 | 4/12 |
-| Hamish Johnson | 2/14 | 0/26 | 0/30 | 0/21 | 0/20 | 12.0 | 0 | 111 | 2 | 55.50 | 9.25 | 2/14 |
-| George Murphy | - | 0/1 | 0/18 | 0/9 | 1/16 | 5.1 | 0 | 44 | 1 | 44.00 | 8.52 | 1/16 |
-| Cameron Renouf | - | - | - |  | 0/7 | 1.0 | 0 | 7 | 0 | - | 7.00 | 0/7 |
-| Richard Booth | 0/13 | 0/25 | 0/23 | 0/10 |  | 8.4 | 0 | 71 | 0 | - | 8.19 | 0/10 |
-| Billy Jones | 0/25 | 0/17 |  |  |  | 5.0 | 0 | 42 | 0 | - | 8.40 | 0/17 |
-| James Mckegg |  |  | 0/22 |  |  | 2.0 | 0 | 22 | 0 | - | 11.00 | 0/22 |
-| Gautham |  |  |  | - | 0/17 | 1.0 | 0 | 17 | 0 | - | 17.00 | 0/17 |
+| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | 28 Nov | O | M | R | W | Ave | Econ | Best |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hugh Burns | 2/11 | 0/21 | 3/18 | 1/29 | 1/15 | 3/8 | 21.1 | 0 | 102 | 10 | 10.20 | 4.82 | 3/8 |
+| Alastair Malcolm | 1/7 | 1/13 |  | 3/30 |  |  | 8.0 | 0 | 50 | 5 | 10.00 | 6.25 | 3/30 |
+| Matt Stone |  | 0/7 | 3/21 | 1/24 | 1/20 |  | 10.0 | 0 | 72 | 5 | 14.40 | 7.20 | 3/21 |
+| Steve Meikle | 0/17 |  | 0/21 | 0/27 | 4/12 | 0/14 | 15.4 | 0 | 91 | 4 | 22.75 | 5.81 | 4/12 |
+| Hamish Johnson | 2/14 | 0/26 | 0/30 | 0/21 | 0/20 | 1/18 | 16.0 | 0 | 129 | 3 | 43.00 | 8.06 | 2/14 |
+| George Murphy | - | 0/1 | 0/18 | 0/9 | 1/16 | 1/1 | 6.1 | 0 | 45 | 2 | 22.50 | 7.30 | 1/1 |
+| Richard Booth | 0/13 | 0/25 | 0/23 | 0/10 |  | 1/8 | 11.4 | 0 | 79 | 1 | 79.00 | 6.77 | 1/8 |
+| Cameron Renouf | - | - | - |  | 0/7 | - | 1.0 | 0 | 7 | 0 | - | 7.00 | 0/7 |
+| Billy Jones | 0/25 | 0/17 |  |  |  |  | 5.0 | 0 | 42 | 0 | - | 8.40 | 0/17 |
+| James Mckegg |  |  | 0/22 |  |  |  | 2.0 | 0 | 22 | 0 | - | 11.00 | 0/22 |
+| Gautham |  |  |  | - | 0/17 | 0/19 | 3.0 | 0 | 36 | 0 | - | 12.00 | 0/17 |
 
 A figure in a match column is wickets/runs. - means he played and did not bowl. A blank cell means he was not in the side.
 
@@ -44,13 +44,13 @@ A figure in a match column is wickets/runs. - means he played and did not bowl. 
 
 | Player | Catches | Run outs | Stumpings |
 | --- | --- | --- | --- |
-| Cameron Renouf | 4 | 0 | 0 |
+| Cameron Renouf | 5 | 0 | 1 |
 | George Murphy | 3 | 0 | 0 |
 | Matt Stone | 3 | 0 | 0 |
+| Gautham | 2 | 0 | 0 |
+| Richard Booth | 2 | 0 | 0 |
 | Steve Meikle | 2 | 0 | 0 |
-| Gautham | 1 | 0 | 0 |
 | Hamish Johnson | 1 | 0 | 0 |
-| Richard Booth | 1 | 0 | 0 |
 | Hugh Burns | 0 | 1 | 0 |
 
 ## Results
@@ -62,6 +62,7 @@ A figure in a match column is wickets/runs. - means he played and did not bowl. 
 | 30 Oct | Weedons Blue | Brookside Park | 169/5 (20.0) | 158/6 (20.0) | Won by 11 runs | 6 |
 | 7 Nov | Sticky Wickets | Kakaha Park | 163/6 (20.0) | 166/5 (19.0) | Lost by 2 wickets | 0 |
 | 21 Nov | 69ers | Foster Park | 120/3 (18.4) | 119/7 (13.4) | Won by 4 wickets | 7 incl. bonus |
+| 28 Nov | Greendale | Greendale Domain | 74/5 (12.2) | 73/6 (16.1) | Won by 2 wickets | 6 |
 
 Seven wickets is all out. Grounds left blank on a card are filled from PlayHQ.
 
@@ -85,24 +86,28 @@ Scorecard: [2026-11-07 vs Sticky Wickets.pdf](<Scorecards/2026-11-07 vs Sticky W
 
 Scorecard: [2026-11-21 vs 69ers.pdf](<Scorecards/2026-11-21 vs 69ers.pdf>)
 
+**28 Nov against Greendale.** The card leaves the ground blank. PlayHQ has this one at Greendale Domain. Carnies bowled first and kept Greendale to 73 for 6 in 16.1 overs. Hugh Burns took 3 for 8, and bowled the second Jackson for a duck with the last ball. Tim made 33 off 32 and Quin was 21 not out off 37. Ed took 3 for 14 in the chase. Richard Booth made 9 off 4, Gautham was caught for a duck off 2, and George Murphy went at 36 for 5. Hugh Burns finished 29 not out off 19, Steve Meikle was 8 not out, and the winning runs came in the 13th over. Five wickets down meant no chase bonus. The eighth did not bat or bowl, and the card leaves him unnamed.
+
+Scorecard: [2026-11-28 vs Greendale.pdf](<Scorecards/2026-11-28 vs Greendale.pdf>)
+
 ## Ladder
 
-PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 21 Nov 2026.
+PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 29 Nov 2026.
 
 |  | Team | P | W | L | Bonus | Pts | For | Against |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **LSCC Carnies** | 5 | 3 | 2 | 2 | 20 | 652 | 642 |
-| 2 | Lincoln Sticky Wickets | 3 | 3 | 0 | 1 | 19 | 504 | 489 |
-| 3 | Darfield Dogs | 2 | 2 | 0 | 1 | 13 | 360 | 309 |
-| 4 | The Rock Weedons Blue | 2 | 1 | 1 | 1 | 7 | 298 | 237 |
-| 5 | Lincoln Warriors | 1 | 1 | 0 | 1 | 7 | 244 | 195 |
-| 6 | LSCC Duck Hunters | 2 | 1 | 1 | 1 | 7 | 179 | 250 |
-| 7 | PHCC Senior Social 8 aSide | 2 | 1 | 1 | 0 | 6 | 302 | 276 |
-| 8 | Jolly Billboards 69ers | 2 | 1 | 1 | 0 | 6 | 289 | 288 |
-| 9 | Preb Fine Legs | 2 | 0 | 2 | 0 | 0 | 368 | 418 |
-| 10 | Springston Hopefull | 2 | 0 | 2 | 0 | 0 | 273 | 284 |
-| 11 | T20 Greendale/Sth Malvern Social | 2 | 0 | 2 | 0 | 0 | 242 | 320 |
-| 12 | Weedons Roosters | 1 | 0 | 1 | 0 | 0 | 141 | 144 |
+| 1 | Lincoln Warriors | 5 | 5 | 0 | 3 | 33 | 800 | 663 |
+| 2 | Lincoln Sticky Wickets | 5 | 5 | 0 | 3 | 33 | 784 | 651 |
+| 3 | **LSCC Carnies** | 6 | 4 | 2 | 2 | 26 | 726 | 715 |
+| 4 | LSCC Duck Hunters | 5 | 3 | 2 | 3 | 21 | 598 | 556 |
+| 5 | PHCC Senior Social 8 aSide | 4 | 2 | 2 | 1 | 13 | 537 | 509 |
+| 6 | Darfield Dogs | 3 | 2 | 1 | 1 | 13 | 469 | 459 |
+| 7 | Jolly Billboards 69ers | 4 | 2 | 2 | 0 | 12 | 553 | 704 |
+| 8 | Preb Fine Legs | 4 | 1 | 3 | 1 | 7 | 441 | 494 |
+| 9 | The Rock Weedons Blue | 4 | 1 | 3 | 1 | 7 | 439 | 416 |
+| 10 | T20 Greendale/Sth Malvern Social | 5 | 1 | 4 | 0 | 6 | 463 | 609 |
+| 11 | Springston Hopefull | 5 | 0 | 4 | 0 | 0 | 557 | 578 |
+| 12 | Weedons Roosters | 2 | 0 | 2 | 0 | 0 | 290 | 303 |
 
 ## Worth a mention
 
@@ -111,36 +116,32 @@ PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 21 Nov 2026.
 | George Murphy | 2 | 5 | 0 | 0 |
 | Cameron Renouf | 1 | 2 | 0 | 0 |
 | Richard Booth | 1 | 2 | 0 | 1 |
-| Hugh Burns | 0 | 4 | 1 | 0 |
+| Hugh Burns | 0 | 5 | 2 | 0 |
 | Alastair Malcolm | 0 | 1 | 1 | 0 |
 | Matt Stone | 0 | 1 | 1 | 2 |
 | Steve Meikle | 0 | 0 | 1 | 0 |
+| Gautham | 0 | 0 | 0 | 1 |
 | James Mckegg | 0 | 0 | 0 | 1 |
 
 A fifty is 50 or more, including a retirement. 3 wickets means 3 or more in a match. A duck is out for 0.
 
 - Fifties: Cameron Renouf 50 off 35 on 10 Oct against Springston Hopeful (retired); Richard Booth 50 off 27 on 30 Oct against Weedons Blue (retired); George Murphy 50 off 39 on 30 Oct against Weedons Blue (retired); George Murphy 53 off 51 on 21 Nov against 69ers (retired).
-- Ducks: Richard Booth, bowled first ball on 10 Oct against Springston Hopeful; Matt Stone, run out first ball on 16 Oct against Leeston Duckhunters; James Mckegg, bowled for a duck off 2 on 30 Oct against Weedons Blue; Matt Stone, bowled first ball on 21 Nov against 69ers.
-- 15 sixes: George Murphy 5, Cameron Renouf 2, Hugh Burns 4, Richard Booth 2, Matt Stone 1, Alastair Malcolm 1.
+- Ducks: Richard Booth, bowled first ball on 10 Oct against Springston Hopeful; Matt Stone, run out first ball on 16 Oct against Leeston Duckhunters; James Mckegg, bowled for a duck off 2 on 30 Oct against Weedons Blue; Matt Stone, bowled first ball on 21 Nov against 69ers; Gautham, caught for a duck off 2 on 28 Nov against Greendale.
+- 16 sixes: George Murphy 5, Hugh Burns 5, Cameron Renouf 2, Richard Booth 2, Matt Stone 1, Alastair Malcolm 1.
 - Fastest innings of 10 balls or more: Hugh Burns, 29 off 13 against Leeston Duckhunters, strike rate 223.1.
 - Best bowling spell: Steve Meikle, 4/12 off 3.4 overs against 69ers.
-- Dot balls, among bowlers with at least two overs: Matt Stone has the best rate, 33 in 60 balls (55%). Hugh Burns has bowled the most dots, 59.
+- Dot balls, among bowlers with at least two overs: Hugh Burns has the best rate, 71 in 127 balls (56%).
 - Nobody has bowled a maiden yet.
 - Bonus points: chase bonus picked up against Springston Hopeful and 69ers; the 11-run win over Weedons Blue was 29 short of the bonus.
-- Extras make up 59 of the 652 runs Carnies have scored, and 69 of the 642 they have conceded.
+- Extras make up 64 of the 726 runs Carnies have scored, and 76 of the 715 they have conceded.
 - Played every game: George Murphy, Hugh Burns, Hamish Johnson.
 
 ## Still to play
 
-Carnies fixtures on PlayHQ as at 21 Nov 2026.
+Carnies fixtures on PlayHQ as at 29 Nov 2026.
 
 | Round | Date | Time | Match | Ground |
 | --- | --- | --- | --- | --- |
-| R6 | 28 Nov 2026 | 2:00pm | T20 Greendale/Sth Malvern Social v Carnies | Greendale Domain |
 | R7 | 5 Dec 2026 | 2:00pm | Carnies v Preb Fine Legs | Southbridge Domain |
 | R8 | 12 Dec 2026 | 2:00pm | Lincoln Warriors v Carnies | Kakaha Park |
 | R9 | 16 Jan 2027 | 2:00pm | Darfield Dogs v Carnies | Darfield Domain |
-| R10 | 23 Jan 2027 | 2:00pm | Carnies v Springston Hopefull | Southbridge Domain |
-| R11 | 30 Jan 2027 | 2:00pm | The Rock Weedons Blue v Carnies | Foster Park |
-
-PlayHQ names in this draw: Springston Hopefull is Springston Hopeful on the cards; The Rock Weedons Blue is Weedons Blue on the cards.
