@@ -8,24 +8,23 @@
   "max_overs": 20,
   "max_overs_per_bowler": 4,
   "points": {"win": 6, "draw": 3, "bonus_runs": 40, "bonus_wickets": 3},
-  "ladder_as_of": "2026-11-29",
+  "ladder_as_of": "2026-12-04",
   "ladder_sort": ["points", "runs for", "wickets taken"],
   "ladder": [
-    {"team": "Lincoln Warriors", "played": 5, "won": 5, "lost": 0, "bonus": 3, "points": 33, "runs_for": 800, "runs_against": 663},
+    {"team": "Lincoln Warriors", "played": 6, "won": 6, "lost": 0, "bonus": 4, "points": 40, "runs_for": 1048, "runs_against": 763},
     {"team": "Lincoln Sticky Wickets", "played": 5, "won": 5, "lost": 0, "bonus": 3, "points": 33, "runs_for": 784, "runs_against": 651},
+    {"team": "LSCC Duck Hunters", "played": 6, "won": 4, "lost": 2, "bonus": 4, "points": 28, "runs_for": 741, "runs_against": 696},
     {"team": "LSCC Carnies", "played": 6, "won": 4, "lost": 2, "bonus": 2, "points": 26, "runs_for": 726, "runs_against": 715},
-    {"team": "LSCC Duck Hunters", "played": 5, "won": 3, "lost": 2, "bonus": 3, "points": 21, "runs_for": 598, "runs_against": 556},
+    {"team": "Darfield Dogs", "played": 5, "won": 3, "lost": 2, "bonus": 1, "points": 19, "runs_for": 830, "runs_against": 802},
     {"team": "PHCC Senior Social 8 aSide", "played": 4, "won": 2, "lost": 2, "bonus": 1, "points": 13, "runs_for": 537, "runs_against": 509},
-    {"team": "Darfield Dogs", "played": 3, "won": 2, "lost": 1, "bonus": 1, "points": 13, "runs_for": 469, "runs_against": 459},
     {"team": "Jolly Billboards 69ers", "played": 4, "won": 2, "lost": 2, "bonus": 0, "points": 12, "runs_for": 553, "runs_against": 704},
-    {"team": "Preb Fine Legs", "played": 4, "won": 1, "lost": 3, "bonus": 1, "points": 7, "runs_for": 441, "runs_against": 494},
-    {"team": "The Rock Weedons Blue", "played": 4, "won": 1, "lost": 3, "bonus": 1, "points": 7, "runs_for": 439, "runs_against": 416},
+    {"team": "The Rock Weedons Blue", "played": 5, "won": 1, "lost": 4, "bonus": 1, "points": 7, "runs_for": 633, "runs_against": 629},
+    {"team": "Preb Fine Legs", "played": 5, "won": 1, "lost": 4, "bonus": 1, "points": 7, "runs_for": 581, "runs_against": 637},
     {"team": "T20 Greendale/Sth Malvern Social", "played": 5, "won": 1, "lost": 4, "bonus": 0, "points": 6, "runs_for": 463, "runs_against": 609},
-    {"team": "Springston Hopefull", "played": 5, "won": 0, "lost": 4, "bonus": 0, "points": 0, "runs_for": 557, "runs_against": 578},
-    {"team": "Weedons Roosters", "played": 2, "won": 0, "lost": 2, "bonus": 0, "points": 0, "runs_for": 290, "runs_against": 303}
+    {"team": "Weedons Roosters", "played": 3, "won": 1, "lost": 2, "bonus": 0, "points": 6, "runs_for": 439, "runs_against": 451},
+    {"team": "Springston Hopefull", "played": 6, "won": 0, "lost": 5, "bonus": 0, "points": 0, "runs_for": 657, "runs_against": 826}
   ],
   "fixtures": [
-    {"round": 7, "date": "2026-12-05", "time": "14:00", "home": "LSCC Carnies", "away": "Preb Fine Legs", "venue": "Southbridge Domain"},
     {"round": 8, "date": "2026-12-12", "time": "14:00", "home": "Lincoln Warriors", "away": "LSCC Carnies", "venue": "Kakaha Park"},
     {"round": 9, "date": "2027-01-16", "time": "14:00", "home": "Darfield Dogs", "away": "LSCC Carnies", "venue": "Darfield Domain"}
   ],
@@ -367,6 +366,61 @@
           {"name": "Ed", "runs": 1, "balls": 4, "fours": 0, "sixes": 0, "dismissal": "caught", "fielder": "Cameron Renouf", "bowler": "Hugh Burns"},
           {"name": "Semisi", "runs": 0, "balls": 4, "fours": 0, "sixes": 0, "dismissal": "stumped", "fielder": "Cameron Renouf", "bowler": "George Murphy"},
           {"name": "Jackson", "runs": 0, "balls": 1, "fours": 0, "sixes": 0, "dismissal": "bowled", "bowler": "Hugh Burns"}
+        ]
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "round": 7,
+      "opponent": "Preb Fine Legs",
+      "playhq_opponent": "Preb Fine Legs",
+      "venue": "Southbridge Domain",
+      "time": "17:38",
+      "toss": "Preb Fine Legs elected to bat",
+      "batted": "second",
+      "result": "win",
+      "margin": {"type": "wickets", "value": 5},
+      "points": 7,
+      "bonus": true,
+      "card": "Scorecards/2026-12-04 vs Preb Fine Legs.pdf",
+      "match_id": "rfsf1201",
+      "xi": ["Richard Booth", "George Murphy", "Rob Mclauchlan", "Alastair Malcolm", "Steve Meikle", "Hugh Burns", "Matt Stone", "Gautham"],
+      "story": "The card leaves the ground blank. PlayHQ has this one at Southbridge Domain on 5 Dec at 2:00pm. It was brought forward to 4 Dec and started at 5:38pm, and the result is not on PlayHQ yet. Preb Fine Legs batted and were 30 for 5 after five overs. Hugh Burns took 4 for 28. He bowled George in the first over, and Alastair Malcolm caught Fionn, Harry, and Max off him. The card gives Harry's catch to Billy Jones. George Murphy's one over was 2 for 13: Gautham caught Henry for a duck, and Jerome was bowled for 1, with Barnaby hitting two sixes in between. Steve Meikle bowled a maiden in the fourth over, six dots with the score stuck on 17 for 3. Barnaby made 54 off 19, with six sixes, and George Murphy caught him off Alastair Malcolm on the last ball. Archie was 38 not out, and the innings closed at 149 for 7 in 14 overs. Richard Booth made 18 and was caught by Lachie off Barnaby at 37 for 1. George Murphy retired on 50 off 38 at the end of the 11th over, with Carnies 102 for 1. Rob Mclauchlan, in his first game, finished 49 not out off 30. Max caught Alastair Malcolm off Will for 12, at 137 for 2. Steve Meikle made 8 not out off 3, and the winning runs came in the 15th over. Two wickets down brought the chase bonus. Gautham did not bat or bowl.",
+      "carnies_batting": {
+        "runs": 150,
+        "wickets": 2,
+        "balls": 89,
+        "extras": {"b": 5, "lb": 1, "w": 5, "nb": 2},
+        "batters": [
+          {"name": "Richard Booth", "runs": 18, "balls": 13, "fours": 3, "sixes": 0, "dismissal": "caught", "fielder": "Lachie", "bowler": "Barnaby"},
+          {"name": "George Murphy", "runs": 50, "balls": 38, "fours": 6, "sixes": 1, "dismissal": "retired"},
+          {"name": "Rob Mclauchlan", "runs": 49, "balls": 30, "fours": 7, "sixes": 1, "dismissal": "not_out"},
+          {"name": "Alastair Malcolm", "runs": 12, "balls": 7, "fours": 1, "sixes": 1, "dismissal": "caught", "fielder": "Max", "bowler": "Will"},
+          {"name": "Steve Meikle", "runs": 8, "balls": 3, "fours": 2, "sixes": 0, "dismissal": "not_out"}
+        ]
+      },
+      "carnies_bowling": {
+        "runs": 149,
+        "wickets": 7,
+        "balls": 84,
+        "extras": {"b": 0, "lb": 0, "w": 1, "nb": 1},
+        "bowlers": [
+          {"name": "Hugh Burns", "balls": 24, "maidens": 0, "runs": 28, "wickets": 4, "dots": 12},
+          {"name": "Steve Meikle", "balls": 9, "maidens": 1, "runs": 6, "wickets": 0, "dots": 6},
+          {"name": "Alastair Malcolm", "balls": 21, "maidens": 0, "runs": 41, "wickets": 1, "dots": 4},
+          {"name": "George Murphy", "balls": 6, "maidens": 0, "runs": 13, "wickets": 2, "dots": 3},
+          {"name": "Richard Booth", "balls": 12, "maidens": 0, "runs": 35, "wickets": 0, "dots": 2},
+          {"name": "Matt Stone", "balls": 12, "maidens": 0, "runs": 26, "wickets": 0, "dots": 3}
+        ],
+        "batters": [
+          {"name": "Harry", "runs": 11, "balls": 8, "fours": 2, "sixes": 0, "dismissal": "caught", "fielder": "Alastair Malcolm", "bowler": "Hugh Burns"},
+          {"name": "George", "runs": 2, "balls": 2, "fours": 0, "sixes": 0, "dismissal": "bowled", "bowler": "Hugh Burns"},
+          {"name": "Fionn", "runs": 2, "balls": 7, "fours": 0, "sixes": 0, "dismissal": "caught", "fielder": "Alastair Malcolm", "bowler": "Hugh Burns"},
+          {"name": "Jerome", "runs": 1, "balls": 8, "fours": 0, "sixes": 0, "dismissal": "bowled", "bowler": "George Murphy"},
+          {"name": "Henry", "runs": 0, "balls": 2, "fours": 0, "sixes": 0, "dismissal": "caught", "fielder": "Gautham", "bowler": "George Murphy"},
+          {"name": "Barnaby", "runs": 54, "balls": 19, "fours": 3, "sixes": 6, "dismissal": "caught", "fielder": "George Murphy", "bowler": "Alastair Malcolm"},
+          {"name": "Archie", "runs": 38, "balls": 22, "fours": 6, "sixes": 0, "dismissal": "not_out"},
+          {"name": "Max", "runs": 39, "balls": 17, "fours": 8, "sixes": 0, "dismissal": "caught", "fielder": "Alastair Malcolm", "bowler": "Hugh Burns"}
         ]
       }
     }

@@ -1,42 +1,43 @@
 # LSCC Carnies, 2026-27
 
-6 games played, 4 wins and 2 losses, 26 points. On the PlayHQ ladder at 29 Nov 2026, Carnies are third.
+7 games played, 5 wins and 2 losses, 33 points. PlayHQ at 4 Dec 2026 has not posted this round, and on that ladder Carnies are 4th.
 
-Next game: 5 Dec 2026, Carnies v Preb Fine Legs at Southbridge Domain, 2:00pm.
+Next game: 12 Dec 2026, Lincoln Warriors v Carnies at Kakaha Park, 2:00pm.
 
 ## Most runs
 
-| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | 28 Nov | I | NO | Runs | HS | Ave | SR | 50 | 4s | 6s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| George Murphy | 27* | 1 | 50† | 19 | 53† | 6 | 6 | 3 | 156 | 53† | 52.00 | 102.0 | 2 | 13 | 5 |
-| Hugh Burns | dnb | 29 | 2 | 24 | 40 | 29* | 5 | 1 | 124 | 40 | 31.00 | 139.3 | 0 | 13 | 5 |
-| Cameron Renouf | 50† | 31 | 23 |  | 6 | 8 | 5 | 1 | 118 | 50† | 29.50 | 118.0 | 1 | 15 | 2 |
-| Richard Booth | 0 | 5 | 50† | 12 |  | 9 | 5 | 1 | 76 | 50† | 19.00 | 158.3 | 1 | 12 | 2 |
-| Steve Meikle | dnb |  | 10 | 46 | 11* | 8* | 4 | 2 | 75 | 46 | 37.50 | 108.7 | 0 | 10 | 0 |
-| Gautham |  |  |  | 31* | 3* | 0 | 3 | 2 | 34 | 31* | 34.00 | 89.5 | 0 | 4 | 0 |
-| Matt Stone |  | 0 | 23 | 9 | 0 |  | 4 | 0 | 32 | 23 | 8.00 | 139.1 | 0 | 3 | 1 |
-| Alastair Malcolm | 3* | 20 |  | 1* |  |  | 3 | 2 | 24 | 20 | 24.00 | 92.3 | 0 | 1 | 1 |
-| Hamish Johnson | dnb | 4* | 1* | 4 | dnb | 9 | 4 | 2 | 18 | 9 | 9.00 | 45.0 | 0 | 0 | 0 |
-| Billy Jones | dnb | 5 |  |  |  | dnb | 1 | 0 | 5 | 5 | 5.00 | 25.0 | 0 | 0 | 0 |
-| James Mckegg |  |  | 0 |  |  |  | 1 | 0 | 0 | 0 | 0.00 | 0.0 | 0 | 0 | 0 |
+| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | 28 Nov | 4 Dec | I | NO | Runs | HS | Ave | SR | 50 | 4s | 6s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| George Murphy | 27* | 1 | 50† | 19 | 53† | 6 | 50† | 7 | 4 | 206 | 53† | 68.67 | 107.9 | 3 | 19 | 6 |
+| Hugh Burns | dnb | 29 | 2 | 24 | 40 | 29* | dnb | 5 | 1 | 124 | 40 | 31.00 | 139.3 | 0 | 13 | 5 |
+| Cameron Renouf | 50† | 31 | 23 |  | 6 | 8 |  | 5 | 1 | 118 | 50† | 29.50 | 118.0 | 1 | 15 | 2 |
+| Richard Booth | 0 | 5 | 50† | 12 |  | 9 | 18 | 6 | 1 | 94 | 50† | 18.80 | 154.1 | 1 | 15 | 2 |
+| Steve Meikle | dnb |  | 10 | 46 | 11* | 8* | 8* | 5 | 3 | 83 | 46 | 41.50 | 115.3 | 0 | 12 | 0 |
+| Rob Mclauchlan |  |  |  |  |  |  | 49* | 1 | 1 | 49 | 49* | - | 163.3 | 0 | 7 | 1 |
+| Alastair Malcolm | 3* | 20 |  | 1* |  |  | 12 | 4 | 2 | 36 | 20 | 18.00 | 109.1 | 0 | 2 | 2 |
+| Gautham |  |  |  | 31* | 3* | 0 | dnb | 3 | 2 | 34 | 31* | 34.00 | 89.5 | 0 | 4 | 0 |
+| Matt Stone |  | 0 | 23 | 9 | 0 |  | dnb | 4 | 0 | 32 | 23 | 8.00 | 139.1 | 0 | 3 | 1 |
+| Hamish Johnson | dnb | 4* | 1* | 4 | dnb | 9 |  | 4 | 2 | 18 | 9 | 9.00 | 45.0 | 0 | 0 | 0 |
+| Billy Jones | dnb | 5 |  |  |  | dnb |  | 1 | 0 | 5 | 5 | 5.00 | 25.0 | 0 | 0 | 0 |
+| James Mckegg |  |  | 0 |  |  |  |  | 1 | 0 | 0 | 0 | 0.00 | 0.0 | 0 | 0 | 0 |
 
 † retired after passing 50, and counted as not out. * not out at the end of the innings. dnb means he was in the side and did not bat. A blank cell means he was not in the side.
 
 ## Most wickets
 
-| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | 28 Nov | O | M | R | W | Ave | Econ | Best |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Hugh Burns | 2/11 | 0/21 | 3/18 | 1/29 | 1/15 | 3/8 | 21.1 | 0 | 102 | 10 | 10.20 | 4.82 | 3/8 |
-| Alastair Malcolm | 1/7 | 1/13 |  | 3/30 |  |  | 8.0 | 0 | 50 | 5 | 10.00 | 6.25 | 3/30 |
-| Matt Stone |  | 0/7 | 3/21 | 1/24 | 1/20 |  | 10.0 | 0 | 72 | 5 | 14.40 | 7.20 | 3/21 |
-| Steve Meikle | 0/17 |  | 0/21 | 0/27 | 4/12 | 0/14 | 15.4 | 0 | 91 | 4 | 22.75 | 5.81 | 4/12 |
-| Hamish Johnson | 2/14 | 0/26 | 0/30 | 0/21 | 0/20 | 1/18 | 16.0 | 0 | 129 | 3 | 43.00 | 8.06 | 2/14 |
-| George Murphy | - | 0/1 | 0/18 | 0/9 | 1/16 | 1/1 | 6.1 | 0 | 45 | 2 | 22.50 | 7.30 | 1/1 |
-| Richard Booth | 0/13 | 0/25 | 0/23 | 0/10 |  | 1/8 | 11.4 | 0 | 79 | 1 | 79.00 | 6.77 | 1/8 |
-| Cameron Renouf | - | - | - |  | 0/7 | - | 1.0 | 0 | 7 | 0 | - | 7.00 | 0/7 |
-| Billy Jones | 0/25 | 0/17 |  |  |  | - | 5.0 | 0 | 42 | 0 | - | 8.40 | 0/17 |
-| James Mckegg |  |  | 0/22 |  |  |  | 2.0 | 0 | 22 | 0 | - | 11.00 | 0/22 |
-| Gautham |  |  |  | - | 0/17 | 0/19 | 3.0 | 0 | 36 | 0 | - | 12.00 | 0/17 |
+| Player | 10 Oct | 16 Oct | 30 Oct | 7 Nov | 21 Nov | 28 Nov | 4 Dec | O | M | R | W | Ave | Econ | Best |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Hugh Burns | 2/11 | 0/21 | 3/18 | 1/29 | 1/15 | 3/8 | 4/28 | 25.1 | 0 | 130 | 14 | 9.29 | 5.17 | 4/28 |
+| Alastair Malcolm | 1/7 | 1/13 |  | 3/30 |  |  | 1/41 | 11.3 | 0 | 91 | 6 | 15.17 | 7.91 | 3/30 |
+| Matt Stone |  | 0/7 | 3/21 | 1/24 | 1/20 |  | 0/26 | 12.0 | 0 | 98 | 5 | 19.60 | 8.17 | 3/21 |
+| George Murphy | - | 0/1 | 0/18 | 0/9 | 1/16 | 1/1 | 2/13 | 7.1 | 0 | 58 | 4 | 14.50 | 8.09 | 2/13 |
+| Steve Meikle | 0/17 |  | 0/21 | 0/27 | 4/12 | 0/14 | 0/6 | 17.1 | 1 | 97 | 4 | 24.25 | 5.65 | 4/12 |
+| Hamish Johnson | 2/14 | 0/26 | 0/30 | 0/21 | 0/20 | 1/18 |  | 16.0 | 0 | 129 | 3 | 43.00 | 8.06 | 2/14 |
+| Richard Booth | 0/13 | 0/25 | 0/23 | 0/10 |  | 1/8 | 0/35 | 13.4 | 0 | 114 | 1 | 114.00 | 8.34 | 1/8 |
+| Cameron Renouf | - | - | - |  | 0/7 | - |  | 1.0 | 0 | 7 | 0 | - | 7.00 | 0/7 |
+| Billy Jones | 0/25 | 0/17 |  |  |  | - |  | 5.0 | 0 | 42 | 0 | - | 8.40 | 0/17 |
+| James Mckegg |  |  | 0/22 |  |  |  |  | 2.0 | 0 | 22 | 0 | - | 11.00 | 0/22 |
+| Gautham |  |  |  | - | 0/17 | 0/19 | - | 3.0 | 0 | 36 | 0 | - | 12.00 | 0/17 |
 
 A figure in a match column is wickets/runs. - means he played and did not bowl. A blank cell means he was not in the side.
 
@@ -45,9 +46,10 @@ A figure in a match column is wickets/runs. - means he played and did not bowl. 
 | Player | Catches | Run outs | Stumpings |
 | --- | --- | --- | --- |
 | Cameron Renouf | 5 | 0 | 1 |
-| George Murphy | 3 | 0 | 0 |
+| George Murphy | 4 | 0 | 0 |
+| Alastair Malcolm | 3 | 0 | 0 |
+| Gautham | 3 | 0 | 0 |
 | Matt Stone | 3 | 0 | 0 |
-| Gautham | 2 | 0 | 0 |
 | Richard Booth | 2 | 0 | 0 |
 | Steve Meikle | 2 | 0 | 0 |
 | Hamish Johnson | 1 | 0 | 0 |
@@ -63,6 +65,7 @@ A figure in a match column is wickets/runs. - means he played and did not bowl. 
 | 7 Nov | Sticky Wickets | Kakaha Park | 163/6 (20.0) | 166/5 (19.0) | Lost by 2 wickets | 0 |
 | 21 Nov | 69ers | Foster Park | 120/3 (18.4) | 119/7 (13.4) | Won by 4 wickets | 7 incl. bonus |
 | 28 Nov | Greendale | Greendale Domain | 74/5 (12.2) | 73/6 (16.1) | Won by 2 wickets | 6 |
+| 4 Dec | Preb Fine Legs | Southbridge Domain | 150/2 (14.5) | 149/7 (14.0) | Won by 5 wickets | 7 incl. bonus |
 
 Seven wickets is all out. Grounds left blank on a card are filled from PlayHQ.
 
@@ -90,58 +93,64 @@ Scorecard: [2026-11-21 vs 69ers.pdf](<Scorecards/2026-11-21 vs 69ers.pdf>)
 
 Scorecard: [2026-11-28 vs Greendale.pdf](<Scorecards/2026-11-28 vs Greendale.pdf>)
 
+**4 Dec against Preb Fine Legs.** The card leaves the ground blank. PlayHQ has this one at Southbridge Domain on 5 Dec at 2:00pm. It was brought forward to 4 Dec and started at 5:38pm, and the result is not on PlayHQ yet. Preb Fine Legs batted and were 30 for 5 after five overs. Hugh Burns took 4 for 28. He bowled George in the first over, and Alastair Malcolm caught Fionn, Harry, and Max off him. The card gives Harry's catch to Billy Jones. George Murphy's one over was 2 for 13: Gautham caught Henry for a duck, and Jerome was bowled for 1, with Barnaby hitting two sixes in between. Steve Meikle bowled a maiden in the fourth over, six dots with the score stuck on 17 for 3. Barnaby made 54 off 19, with six sixes, and George Murphy caught him off Alastair Malcolm on the last ball. Archie was 38 not out, and the innings closed at 149 for 7 in 14 overs. Richard Booth made 18 and was caught by Lachie off Barnaby at 37 for 1. George Murphy retired on 50 off 38 at the end of the 11th over, with Carnies 102 for 1. Rob Mclauchlan, in his first game, finished 49 not out off 30. Max caught Alastair Malcolm off Will for 12, at 137 for 2. Steve Meikle made 8 not out off 3, and the winning runs came in the 15th over. Two wickets down brought the chase bonus. Gautham did not bat or bowl.
+
+Scorecard: [2026-12-04 vs Preb Fine Legs.pdf](<Scorecards/2026-12-04 vs Preb Fine Legs.pdf>)
+
 ## Ladder
 
-PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 29 Nov 2026.
+PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 4 Dec 2026.
 
 |  | Team | P | W | L | Bonus | Pts | For | Against |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Lincoln Warriors | 5 | 5 | 0 | 3 | 33 | 800 | 663 |
+| 1 | Lincoln Warriors | 6 | 6 | 0 | 4 | 40 | 1048 | 763 |
 | 2 | Lincoln Sticky Wickets | 5 | 5 | 0 | 3 | 33 | 784 | 651 |
-| 3 | **LSCC Carnies** | 6 | 4 | 2 | 2 | 26 | 726 | 715 |
-| 4 | LSCC Duck Hunters | 5 | 3 | 2 | 3 | 21 | 598 | 556 |
-| 5 | PHCC Senior Social 8 aSide | 4 | 2 | 2 | 1 | 13 | 537 | 509 |
-| 6 | Darfield Dogs | 3 | 2 | 1 | 1 | 13 | 469 | 459 |
+| 3 | LSCC Duck Hunters | 6 | 4 | 2 | 4 | 28 | 741 | 696 |
+| 4 | **LSCC Carnies** | 6 | 4 | 2 | 2 | 26 | 726 | 715 |
+| 5 | Darfield Dogs | 5 | 3 | 2 | 1 | 19 | 830 | 802 |
+| 6 | PHCC Senior Social 8 aSide | 4 | 2 | 2 | 1 | 13 | 537 | 509 |
 | 7 | Jolly Billboards 69ers | 4 | 2 | 2 | 0 | 12 | 553 | 704 |
-| 8 | Preb Fine Legs | 4 | 1 | 3 | 1 | 7 | 441 | 494 |
-| 9 | The Rock Weedons Blue | 4 | 1 | 3 | 1 | 7 | 439 | 416 |
+| 8 | The Rock Weedons Blue | 5 | 1 | 4 | 1 | 7 | 633 | 629 |
+| 9 | Preb Fine Legs | 5 | 1 | 4 | 1 | 7 | 581 | 637 |
 | 10 | T20 Greendale/Sth Malvern Social | 5 | 1 | 4 | 0 | 6 | 463 | 609 |
-| 11 | Springston Hopefull | 5 | 0 | 4 | 0 | 0 | 557 | 578 |
-| 12 | Weedons Roosters | 2 | 0 | 2 | 0 | 0 | 290 | 303 |
+| 11 | Weedons Roosters | 3 | 1 | 2 | 0 | 6 | 439 | 451 |
+| 12 | Springston Hopefull | 6 | 0 | 5 | 0 | 0 | 657 | 826 |
+
+PlayHQ has not posted this round. From the scorecards: 7 games, 5 wins and 2 losses, 33 points, 876 for and 864 against.
 
 ## Worth a mention
 
 | Player | 50's | 6's | 3 wickets | Ducks |
 | --- | --- | --- | --- | --- |
-| George Murphy | 2 | 5 | 0 | 0 |
+| George Murphy | 3 | 6 | 0 | 0 |
 | Cameron Renouf | 1 | 2 | 0 | 0 |
 | Richard Booth | 1 | 2 | 0 | 1 |
-| Hugh Burns | 0 | 5 | 2 | 0 |
-| Alastair Malcolm | 0 | 1 | 1 | 0 |
+| Hugh Burns | 0 | 5 | 3 | 0 |
+| Alastair Malcolm | 0 | 2 | 1 | 0 |
 | Matt Stone | 0 | 1 | 1 | 2 |
+| Rob Mclauchlan | 0 | 1 | 0 | 0 |
 | Steve Meikle | 0 | 0 | 1 | 0 |
 | Gautham | 0 | 0 | 0 | 1 |
 | James Mckegg | 0 | 0 | 0 | 1 |
 
 A fifty is 50 or more, including a retirement. 3 wickets means 3 or more in a match. A duck is out for 0.
 
-- Fifties: Cameron Renouf 50 off 35 on 10 Oct against Springston Hopeful (retired); Richard Booth 50 off 27 on 30 Oct against Weedons Blue (retired); George Murphy 50 off 39 on 30 Oct against Weedons Blue (retired); George Murphy 53 off 51 on 21 Nov against 69ers (retired).
+- Fifties: Cameron Renouf 50 off 35 on 10 Oct against Springston Hopeful (retired); Richard Booth 50 off 27 on 30 Oct against Weedons Blue (retired); George Murphy 50 off 39 on 30 Oct against Weedons Blue (retired); George Murphy 53 off 51 on 21 Nov against 69ers (retired); George Murphy 50 off 38 on 4 Dec against Preb Fine Legs (retired).
 - Ducks: Richard Booth, bowled first ball on 10 Oct against Springston Hopeful; Matt Stone, run out first ball on 16 Oct against Leeston Duckhunters; James Mckegg, bowled for a duck off 2 on 30 Oct against Weedons Blue; Matt Stone, bowled first ball on 21 Nov against 69ers; Gautham, caught for a duck off 2 on 28 Nov against Greendale.
-- 16 sixes: George Murphy 5, Hugh Burns 5, Cameron Renouf 2, Richard Booth 2, Matt Stone 1, Alastair Malcolm 1.
+- 19 sixes: George Murphy 6, Hugh Burns 5, Alastair Malcolm 2, Cameron Renouf 2, Richard Booth 2, Matt Stone 1, Rob Mclauchlan 1.
 - Fastest innings of 10 balls or more: Hugh Burns, 29 off 13 against Leeston Duckhunters, strike rate 223.1.
 - Best bowling spell: Steve Meikle, 4/12 off 3.4 overs against 69ers.
-- Dot balls, among bowlers with at least two overs: Hugh Burns has the best rate, 71 in 127 balls (56%).
-- Nobody has bowled a maiden yet.
-- Bonus points: chase bonus picked up against Springston Hopeful and 69ers; the 11-run win over Weedons Blue was 29 short of the bonus.
-- Extras make up 64 of the 726 runs Carnies have scored, and 76 of the 715 they have conceded.
-- Played every game: George Murphy, Hugh Burns, Hamish Johnson.
+- Dot balls, among bowlers with at least two overs: Hugh Burns has the best rate, 83 in 151 balls (55%).
+- Maidens bowled: 1.
+- Bonus points: chase bonus picked up against Springston Hopeful, 69ers, and Preb Fine Legs; the 11-run win over Weedons Blue was 29 short of the bonus.
+- Extras make up 77 of the 876 runs Carnies have scored, and 78 of the 864 they have conceded.
+- Played every game: George Murphy, Hugh Burns.
 
 ## Still to play
 
-Carnies fixtures on PlayHQ as at 29 Nov 2026.
+Carnies fixtures on PlayHQ as at 4 Dec 2026.
 
 | Round | Date | Time | Match | Ground |
 | --- | --- | --- | --- | --- |
-| R7 | 5 Dec 2026 | 2:00pm | Carnies v Preb Fine Legs | Southbridge Domain |
 | R8 | 12 Dec 2026 | 2:00pm | Lincoln Warriors v Carnies | Kakaha Park |
 | R9 | 16 Jan 2027 | 2:00pm | Darfield Dogs v Carnies | Darfield Domain |

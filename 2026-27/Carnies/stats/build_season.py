@@ -408,7 +408,7 @@ def innings_notes(data: dict, batters: list[dict], bowlers: list[dict]) -> list[
         notes.append(fifty_note(data, fifties))
     if ducks:
         notes.append("Ducks: " + "; ".join(duck_phrase(item) for item in ducks) + ".")
-    six_hitters = [row for row in batters if row["sixes"]]
+    six_hitters = sorted((row for row in batters if row["sixes"]), key=lambda row: (-row["sixes"], row["name"]))
     if six_hitters:
         detail = ", ".join(f"{row['name']} {row['sixes']}" for row in six_hitters)
         total = sum(row["sixes"] for row in six_hitters)
@@ -451,7 +451,7 @@ def innings_notes(data: dict, batters: list[dict], bowlers: list[dict]) -> list[
     ]
     bonus_bits = []
     if earned:
-        bonus_bits.append("chase bonus picked up against " + " and ".join(earned))
+        bonus_bits.append("chase bonus picked up against " + join_and(earned))
     if short:
         bonus_bits.append("; ".join(short))
     if bonus_bits:
