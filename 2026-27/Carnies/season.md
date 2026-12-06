@@ -1,6 +1,8 @@
 # LSCC Carnies, 2026-27
 
-7 games played, 5 wins and 2 losses, 33 points. PlayHQ at 4 Dec 2026 has not posted this round, and on that ladder Carnies are 4th.
+7 games played, 5 wins and 2 losses, 33 points. On the PlayHQ ladder at 6 Dec 2026, Carnies are second.
+
+2 teams are level on 33 points. PlayHQ sorts that by runs scored, then wickets taken. Runs scored: Carnies 876 from 7 games and Lincoln Sticky Wickets 784 from 5 games. Lincoln Sticky Wickets are unbeaten.
 
 Next game: 12 Dec 2026, Lincoln Warriors v Carnies at Kakaha Park, 2:00pm.
 
@@ -93,30 +95,28 @@ Scorecard: [2026-11-21 vs 69ers.pdf](<Scorecards/2026-11-21 vs 69ers.pdf>)
 
 Scorecard: [2026-11-28 vs Greendale.pdf](<Scorecards/2026-11-28 vs Greendale.pdf>)
 
-**4 Dec against Preb Fine Legs.** The card leaves the ground blank. PlayHQ has this one at Southbridge Domain on 5 Dec at 2:00pm. It was brought forward to 4 Dec and started at 5:38pm, and the result is not on PlayHQ yet. Preb Fine Legs batted and were 30 for 5 after five overs. Hugh Burns took 4 for 28. He bowled George in the first over, and Alastair Malcolm caught Fionn, Harry, and Max off him. The card gives Harry's catch to Billy Jones. George Murphy's one over was 2 for 13: Gautham caught Henry for a duck, and Jerome was bowled for 1, with Barnaby hitting two sixes in between. Steve Meikle bowled a maiden in the fourth over, six dots with the score stuck on 17 for 3. Barnaby made 54 off 19, with six sixes, and George Murphy caught him off Alastair Malcolm on the last ball. Archie was 38 not out, and the innings closed at 149 for 7 in 14 overs. Richard Booth made 18 and was caught by Lachie off Barnaby at 37 for 1. George Murphy retired on 50 off 38 at the end of the 11th over, with Carnies 102 for 1. Rob Mclauchlan, in his first game, finished 49 not out off 30. Max caught Alastair Malcolm off Will for 12, at 137 for 2. Steve Meikle made 8 not out off 3, and the winning runs came in the 15th over. Two wickets down brought the chase bonus. Gautham did not bat or bowl.
+**4 Dec against Preb Fine Legs.** The card leaves the ground blank. PlayHQ has this one at Southbridge Domain, and on 5 Dec at 2:00pm. Carnies started at 5:38pm on 4 Dec. PlayHQ has the scores as 150 and 149, with Carnies winning. Preb Fine Legs batted and were 30 for 5 after five overs. Hugh Burns took 4 for 28. He bowled George in the first over, and Alastair Malcolm caught Fionn, Harry, and Max off him. The card gives Harry's catch to Billy Jones. George Murphy's one over was 2 for 13: Gautham caught Henry for a duck, and Jerome was bowled for 1, with Barnaby hitting two sixes in between. Steve Meikle bowled a maiden in the fourth over, six dots with the score stuck on 17 for 3. Barnaby made 54 off 19, with six sixes, and George Murphy caught him off Alastair Malcolm on the last ball. Archie was 38 not out, and the innings closed at 149 for 7 in 14 overs. Richard Booth made 18 and was caught by Lachie off Barnaby at 37 for 1. George Murphy retired on 50 off 38 at the end of the 11th over, with Carnies 102 for 1. Rob Mclauchlan, in his first game, finished 49 not out off 30. Max caught Alastair Malcolm off Will for 12, at 137 for 2. Steve Meikle made 8 not out off 3, and the winning runs came in the 15th over. Two wickets down brought the chase bonus. Gautham did not bat or bowl.
 
 Scorecard: [2026-12-04 vs Preb Fine Legs.pdf](<Scorecards/2026-12-04 vs Preb Fine Legs.pdf>)
 
 ## Ladder
 
-PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 4 Dec 2026.
+PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 6 Dec 2026.
 
 |  | Team | P | W | L | Bonus | Pts | For | Against |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Lincoln Warriors | 6 | 6 | 0 | 4 | 40 | 1048 | 763 |
-| 2 | Lincoln Sticky Wickets | 5 | 5 | 0 | 3 | 33 | 784 | 651 |
-| 3 | LSCC Duck Hunters | 6 | 4 | 2 | 4 | 28 | 741 | 696 |
-| 4 | **LSCC Carnies** | 6 | 4 | 2 | 2 | 26 | 726 | 715 |
+| 2 | **LSCC Carnies** | 7 | 5 | 2 | 3 | 33 | 876 | 864 |
+| 3 | Lincoln Sticky Wickets | 5 | 5 | 0 | 3 | 33 | 784 | 651 |
+| 4 | LSCC Duck Hunters | 6 | 4 | 2 | 4 | 28 | 741 | 696 |
 | 5 | Darfield Dogs | 5 | 3 | 2 | 1 | 19 | 830 | 802 |
 | 6 | PHCC Senior Social 8 aSide | 4 | 2 | 2 | 1 | 13 | 537 | 509 |
 | 7 | Jolly Billboards 69ers | 4 | 2 | 2 | 0 | 12 | 553 | 704 |
 | 8 | The Rock Weedons Blue | 5 | 1 | 4 | 1 | 7 | 633 | 629 |
-| 9 | Preb Fine Legs | 5 | 1 | 4 | 1 | 7 | 581 | 637 |
+| 9 | Preb Fine Legs | 6 | 1 | 5 | 1 | 7 | 730 | 787 |
 | 10 | T20 Greendale/Sth Malvern Social | 5 | 1 | 4 | 0 | 6 | 463 | 609 |
 | 11 | Weedons Roosters | 3 | 1 | 2 | 0 | 6 | 439 | 451 |
 | 12 | Springston Hopefull | 6 | 0 | 5 | 0 | 0 | 657 | 826 |
-
-PlayHQ has not posted this round. From the scorecards: 7 games, 5 wins and 2 losses, 33 points, 876 for and 864 against.
 
 ## Worth a mention
 
@@ -148,7 +148,7 @@ A fifty is 50 or more, including a retirement. 3 wickets means 3 or more in a ma
 
 ## Still to play
 
-Carnies fixtures on PlayHQ as at 4 Dec 2026.
+Carnies fixtures on PlayHQ as at 6 Dec 2026.
 
 | Round | Date | Time | Match | Ground |
 | --- | --- | --- | --- | --- |
