@@ -1,6 +1,6 @@
 # LSCC Carnies, 2026-27
 
-8 games played, 5 wins and 3 losses, 33 points. PlayHQ at 12 Dec 2026 has not posted this round, and on that ladder Carnies are 4th.
+8 games played, 5 wins and 3 losses, 33 points. On the PlayHQ ladder at 12 Dec 2026, Carnies are 4th.
 
 Next game: 16 Jan 2027, Darfield Dogs v Carnies at Darfield Domain, 2:00pm.
 
@@ -98,7 +98,7 @@ Scorecard: [2026-11-28 vs Greendale.pdf](<Scorecards/2026-11-28 vs Greendale.pdf
 
 Scorecard: [2026-12-04 vs Preb Fine Legs.pdf](<Scorecards/2026-12-04 vs Preb Fine Legs.pdf>)
 
-**12 Dec against Lincoln Warriors.** The card leaves the ground blank. PlayHQ has this one at Kakaha Park, at 2:00pm, and still lists the game as pending. Lincoln Warriors batted first. After six overs they were 74 for 0, Sam 40 off 21 and Alan 26 off 15. Sam retired on 50 off 25 in Richard Booth's fourth over. At ten overs the score was 121 for 0. Hammad made 41 off 18, five of them sixes, and Matt Stone caught him off Hugh Burns at 130 for 1. Burns took 4 for 22: Hammad, Alan bowled for 32, Rahul caught by Richard Booth for 6, and Will bowled for 6. George Murphy bowled Umar for 2. Steve Meikle had Karan caught by George Murphy for 20. Sam came back in the 19th over, once Karan was out, and finished 63 not out off 32. Warriors made 200 for 6. Gautham and Alastair Malcolm opened the chase. Riz had Malcolm caught by Hammad for 11, at 20 for 1. Karan bowled Gautham for 7, at 24 for 2. Hugh Burns made 35 off 24, with eight fours, and Alan caught him off Umar at 96 for 4. Alan also caught Steve Meikle and George Murphy. Murphy made 47 off 33. Richard Booth made 30 off 14, with four sixes, and Riz caught him off Rahul at 139 for 5. Hamish Johnson was last out, bowled by Umar for 1. Carnies were 161 all out in 17 overs. Warriors won by 39 runs, one short of the bonus point for a first-innings win by 40 or more. Matt Stone finished 4 not out. Gautham did not bowl.
+**12 Dec against Lincoln Warriors.** The card leaves the ground blank. PlayHQ has this one at Kakaha Park, at 2:00pm, scored 200 to 161, with Lincoln Warriors winning. Lincoln Warriors batted first. After six overs they were 74 for 0, Sam 40 off 21 and Alan 26 off 15. Sam retired on 50 off 25 in Richard Booth's fourth over. At ten overs the score was 121 for 0. Hammad made 41 off 18, five of them sixes, and Matt Stone caught him off Hugh Burns at 130 for 1. Burns took 4 for 22: Hammad, Alan bowled for 32, Rahul caught by Richard Booth for 6, and Will bowled for 6. George Murphy bowled Umar for 2. Steve Meikle had Karan caught by George Murphy for 20. Sam came back in the 19th over, once Karan was out, and finished 63 not out off 32. Warriors made 200 for 6. Gautham and Alastair Malcolm opened the chase. Riz had Malcolm caught by Hammad for 11, at 20 for 1. Karan bowled Gautham for 7, at 24 for 2. Hugh Burns made 35 off 24, with eight fours, and Alan caught him off Umar at 96 for 4. Alan also caught Steve Meikle and George Murphy. Murphy made 47 off 33. Richard Booth made 30 off 14, with four sixes, and Riz caught him off Rahul at 139 for 5. Hamish Johnson was last out, bowled by Umar for 1. Carnies were 161 all out in 17 overs. Warriors won by 39 runs, one short of the bonus point for a first-innings win by 40 or more. Matt Stone finished 4 not out. Gautham did not bowl.
 
 Scorecard: [2026-12-12 vs Lincoln Warriors.pdf](<Scorecards/2026-12-12 vs Lincoln Warriors.pdf>)
 
@@ -108,10 +108,10 @@ PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 12 Dec 2026.
 
 |  | Team | P | W | L | Bonus | Pts | For | Against |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Lincoln Warriors | 6 | 6 | 0 | 4 | 40 | 1048 | 763 |
+| 1 | Lincoln Warriors | 7 | 7 | 0 | 4 | 46 | 1248 | 924 |
 | 2 | Lincoln Sticky Wickets | 6 | 6 | 0 | 4 | 40 | 784 | 651 |
 | 3 | LSCC Duck Hunters | 7 | 5 | 2 | 5 | 35 | 741 | 696 |
-| 4 | **LSCC Carnies** | 7 | 5 | 2 | 3 | 33 | 876 | 864 |
+| 4 | **LSCC Carnies** | 8 | 5 | 3 | 3 | 33 | 1037 | 1064 |
 | 5 | Darfield Dogs | 7 | 3 | 2 | 1 | 22 | 830 | 802 |
 | 6 | PHCC Senior Social 8 aSide | 5 | 2 | 2 | 1 | 16 | 537 | 509 |
 | 7 | Jolly Billboards 69ers | 4 | 2 | 2 | 0 | 12 | 553 | 704 |
@@ -120,8 +120,6 @@ PlayHQ, Selwyn/BP T20 8-a-side Social grade, as at 12 Dec 2026.
 | 10 | T20 Greendale/Sth Malvern Social | 6 | 1 | 4 | 0 | 6 | 463 | 609 |
 | 11 | Weedons Roosters | 3 | 1 | 2 | 0 | 6 | 439 | 451 |
 | 12 | Springston Hopefull | 6 | 0 | 5 | 0 | 0 | 657 | 826 |
-
-PlayHQ has not posted this round. From the scorecards: 8 games, 5 wins and 3 losses, 33 points, 1037 for and 1064 against.
 
 ## Worth a mention
 
